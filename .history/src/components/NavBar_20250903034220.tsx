@@ -1,0 +1,30 @@
+
+
+
+export const NavBar = () => {
+    return <nav className="fixed top-0 w-full z-40 bg-[rgba(10, 10, 10, 0.8)] backdrop-blur-lg border-b border-white/10">
+        <div className="max-w-5xl mx-auto px-4">
+            <div className="flex justify-between items-center h-16">
+                <a href="#Home">Lasisi 
+                    <span className="text-blue-500">.tech</span>
+                    </a>
+                
+             <div className="flex gap-10">
+                <a href="#Home">Home</a>
+                <a href="#About">About</a>
+                <a href="#Projects">Projects</a>
+                <a href="#Contacts">contact</a>
+             </div>
+
+             <div className="w-h h-5 relative cursor-pointer z-40 md:hidden">
+                
+
+             </div>
+
+            </div>
+
+
+        </div>
+        
+         </nav>
+}

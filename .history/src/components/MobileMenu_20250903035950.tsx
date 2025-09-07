@@ -1,0 +1,11 @@
+
+
+export const MobileMenu =() => {
+
+
+    return (
+        <div className={`fixed top-0 w-full bg-[rgba(10, 10, 10, 0.8)]`}>
+        </div>
+
+    )
+}
